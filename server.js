@@ -17,7 +17,7 @@ connectDB();
 
 // Middleware
 const allowedOrigins = (process.env.CLIENT_URL );
-console.log(allowedOrigins);
+//console.log(allowedOrigins);
 app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use(express.json());
 app.use(morgan("dev"));
